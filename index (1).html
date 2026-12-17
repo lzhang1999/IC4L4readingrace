@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>L4 Reading Cloze Race | 生活與健康</title>
+<style>
+:root{color-scheme:light;--ink:#16352f;--muted:#526861;--green:#17674e;--pale:#e5f2e9;--bg:#f5f7f2;--border:#d6e0d8;--red:#b0362a}*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:system-ui,-apple-system,BlinkMacSystemFont,"Noto Sans CJK SC","PingFang SC","Microsoft YaHei",sans-serif}button,input,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.5}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #e5a632;outline-offset:3px}main{max-width:1040px;margin:auto;padding:32px 24px 60px}header{display:flex;justify-content:space-between;gap:24px;align-items:center;margin-bottom:24px}.eyebrow{font-size:13px;text-transform:uppercase;letter-spacing:.12em;color:var(--green);font-weight:750}h1{font-size:clamp(28px,4.5vw,44px);line-height:1.2;margin:9px 0 6px;letter-spacing:-.04em}p{line-height:1.65;margin:0;color:var(--muted)}select,input.name{padding:11px 13px;border:1px solid var(--border);border-radius:10px;background:white;color:var(--ink)}.panel{background:white;border:1px solid var(--border);border-radius:20px;padding:clamp(22px,4vw,42px);box-shadow:0 8px 28px #16352f08}.intro{max-width:720px;margin:30px auto}.intro h2{font-size:30px;margin:0 0 12px}.intro ul{padding-left:22px;line-height:1.8;color:var(--muted)}.btn{border:1px solid var(--green);border-radius:12px;padding:13px 21px;background:var(--green);color:white;font-weight:700;min-height:48px}.secondary{background:white;color:var(--green);border-color:var(--border)}.controls{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-top:24px}.stats{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:12px;margin-bottom:16px}.stat{border-radius:15px;background:white;border:1px solid var(--border);padding:14px 18px}.stat small{display:block;font-size:12px;color:var(--muted);font-weight:650;letter-spacing:.035em}.number{font-size:clamp(20px,4vw,30px);font-weight:800;font-variant-numeric:tabular-nums}.progress{height:8px;border-radius:999px;background:#dbe6dc;overflow:hidden;margin-bottom:22px}.progress span{display:block;background:#4a9a73;height:100%;width:0;transition:width .2s}h2{font-size:clamp(23px,3.5vw,33px);margin:4px 0 15px}.bank{border-radius:13px;background:var(--pale);padding:14px 16px;margin:18px 0 24px}.bank .label{font-weight:750;font-size:13px;color:var(--green);margin-bottom:9px}.words{display:flex;gap:8px;flex-wrap:wrap}.word{padding:5px 13px;background:white;border:1px solid #c5dcc9;border-radius:8px;font-size:20px;line-height:1.5}.passage{font-size:clamp(21px,3vw,27px);line-height:2.2;color:var(--ink);overflow-wrap:anywhere}.blank{display:inline-flex;align-items:center;gap:4px;vertical-align:middle;white-space:nowrap;margin:0 3px}.blank .n{font-size:13px;color:var(--muted);font-weight:bold}.blank input{width:6.1em;max-width:53vw;height:1.8em;line-height:1.4;padding:4px 8px;border:2px solid #a7bdb0;border-radius:9px;background:#fbfdfa;font-size:inherit;text-align:center;color:var(--ink);ime-mode:active}.blank input[data-state="ok"]{background:#e2f2e6;border-color:#43976a;color:#12633c}.blank input[data-state="bad"]{background:#fff1ef;border-color:#bd5a4d}.feedback{min-height:28px;margin-top:13px;font-weight:700;color:var(--green)}.feedback.error{color:var(--red)}.foot{display:flex;justify-content:space-between;align-items:center;margin-top:18px;gap:10px}.steps{display:flex;gap:7px}.step{width:30px;height:30px;display:grid;place-items:center;border:1px solid var(--border);border-radius:9px;color:var(--muted);font-weight:650}.step.current{background:var(--green);color:white;border-color:var(--green)}.step.complete{background:var(--pale);color:var(--green)}.result{text-align:center;max-width:740px;margin:25px auto}.result .time{font-variant-numeric:tabular-nums;font-size:clamp(48px,9vw,84px);letter-spacing:-.06em;font-weight:850;color:var(--green);margin:15px 0 0}.result .result-label{font-size:13px;text-transform:uppercase;letter-spacing:.1em;color:var(--muted)}.result .stats{margin:25px auto;max-width:520px;grid-template-columns:1fr 1fr}.result .controls{justify-content:center}[hidden]{display:none!important}@media(max-width:600px){main{padding:20px 12px 40px}header{align-items:flex-start;flex-direction:column;gap:12px}.stats{gap:6px}.stat{padding:10px}.stat small{font-size:11px}.foot{flex-wrap:wrap}.controls .btn{flex:1}.passage{line-height:2.45}.blank input{width:5.8em}}
+.passage-list{list-style:none;padding:0;margin:12px 0 20px;display:grid;gap:8px}.passage-list li{display:flex;align-items:center;gap:12px;border:1px solid var(--border);border-radius:10px;padding:8px 12px;background:#fbfdfa;color:var(--ink)}.passage-list .index{display:grid;place-items:center;border-radius:50%;background:var(--pale);color:var(--green);font-weight:750;min-width:29px;height:29px}.progress-list{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:7px;margin:15px 0}.progress-list .step{height:auto;width:auto;min-height:56px;display:flex;flex-direction:column;justify-content:center;text-align:center;padding:7px 4px;font-size:12px;line-height:1.4;overflow-wrap:anywhere}.progress-list .step strong{font-size:15px}.version{font-size:12px;color:var(--muted);text-align:center;margin-top:20px}
+</style>
+</head>
+<body><main>
+<header><div><div class="eyebrow">Chinese 4 · Lesson 4</div><h1 id="title">阅读填空挑战 / 閱讀填空挑戰</h1><p>Reading Cloze Race · 生活与健康 / 生活與健康</p></div><label><span class="eyebrow" style="display:block;margin-bottom:6px">Reading script</span><select id="script" aria-label="Reading script"><option value="s">简体中文 Simplified</option><option value="t">繁體中文 Traditional</option></select></label></header>
+<section class="panel intro" id="intro">
+<h2>Ready to race?</h2><p>Read each passage carefully. Use the context to decide which vocabulary word fits each blank.</p>
+<ul><li>5 passages · 20 blanks</li><li>Type the Chinese characters yourself. Both writing systems are accepted.</li><li>Each word bank has two extra words.</li><li>Click Check answers. If all four are correct, the next passage opens automatically. The stopwatch runs until the last correct answer.</li></ul>
+<h3 style="margin:18px 0 0">All five passages / 五篇短文</h3><ol class="passage-list" id="passageList"></ol><label for="name">Name or initials (optional, stays on this device)</label><br><input class="name" id="name" maxlength="40" autocomplete="off" placeholder="Your name or initials">
+<div class="controls"><button class="btn" id="start">Start race</button></div></section>
+<section id="game" hidden>
+<div class="stats"><div class="stat"><small>ELAPSED TIME</small><div class="number" id="timer">00:00.0</div></div><div class="stat"><small>PASSAGE</small><div class="number" id="page">1 / 5</div></div><div class="stat"><small>CORRECT</small><div class="number" id="count">0 / 20</div></div></div>
+<div class="progress" role="progressbar" aria-label="Correct answers" aria-valuemin="0" aria-valuemax="20" aria-valuenow="0" id="progress"><span id="bar"></span></div>
+<section class="panel"><div class="eyebrow" id="topic">Reading 1</div><div id="notice" role="status" aria-live="polite" class="feedback" style="min-height:0;margin:0" hidden></div><h2 id="heading"></h2>
+<div class="bank"><div class="label">Word bank · 词语库 / 詞語庫</div><div class="words" id="bank"></div></div>
+<form id="form" novalidate><div class="passage" id="text"></div><div class="controls"><button class="btn" id="check" type="button">Check answers</button></div></form><div class="feedback" id="feedback" role="status" aria-live="polite"></div></section>
+<div class="progress-list" id="steps" aria-label="Passage progress"></div><div class="foot"><span id="completedLabel">0 of 5 passages complete</span><button class="btn secondary" id="restart" type="button">Restart race</button></div>
+</section>
+<section class="panel result" id="result" hidden>
+<div class="eyebrow">Race complete</div><h2>恭喜你！Congratulations!</h2><p id="player"></p><div class="time" id="finalTime">00:00.0</div><div class="result-label">Official completion time (this device)</div>
+<div class="stats"><div class="stat"><small>CORRECT ANSWERS</small><div class="number" id="finalCorrect">0 / 20</div></div><div class="stat"><small>CHECK ATTEMPTS</small><div class="number" id="attempts">5</div></div></div>
+<p id="finalPassages"></p><p>Show this screen to your teacher to compare completion times.</p><div class="controls"><button class="btn" id="again">Play again</button></div></section>
+<p class="version">Five-passage edition · v3</p></main>
+<script>
+const passages=[
+{title:['在公园里','在公園裡'],parts:[
+['早晨，我到公园里散步，看见很多已经','早晨，我到公園裡散步，看見很多已經'],['的老人。他们不用花钱就可以在公园里','的老人。他們不用花錢就可以在公園裡'],['身体。有的在打','身體。有的在打'],['，有的在跳广场舞。虽然他们年纪大了，但看起来很有','，有的在跳廣場舞。雖然他們年紀大了，但看起來很有'],['。','。']],answers:[['退休','退休'],['锻炼','鍛鍊','鍛煉','鍛練'],['太极拳','太極拳'],['活力','活力']],extra:[['博物馆','博物館'],['饮食','飲食']]},
+{title:['改变生活习惯','改變生活習慣'],parts:[
+['以前，小林每天晚上十二点以后才睡觉，经常','以前，小林每天晚上十二點以後才睡覺，經常'],['。医生建议他多','。醫生建議他多'],['自己的健康，养成好的生活','自己的健康，養成好的生活'],['。现在，他每天晚饭后和家人一起出门','。現在，他每天晚飯後和家人一起出門'],['，走半个小时再回家。','，走半個小時再回家。']],answers:[['熬夜','熬夜'],['注意','注意'],['习惯','習慣'],['散步','散步']],extra:[['退休','退休'],['咳嗽','咳嗽']]},
+{title:['不同的运动方式','不同的運動方式'],parts:[
+['林雪梅的叔叔和阿姨都很','林雪梅的叔叔和阿姨都很'],['健康。叔叔打太极拳已经打了十年了，阿姨喜欢在家做','健康。叔叔打太極拳已經打了十年了，阿姨喜歡在家做'],['。他们家离','。他們家離'],['太远，所以很少去那里运动。他们认为，只要每天坚持运动，在哪儿运动都可以，不','太遠，所以很少去那裡運動。他們認為，只要每天堅持運動，在哪兒運動都可以，不'],['要去那里。','要去那裡。']],answers:[['重视','重視'],['瑜伽','瑜伽'],['健身房','健身房'],['一定','一定']],extra:[['博物馆','博物館'],['退休','退休']]},
+{title:['食品与营养','食品與營養'],parts:[
+['健康跟我们的','健康跟我們的'],['习惯有很大的关系。不同的食品含有不同的','習慣有很大的關係。不同的食品含有不同的'],['。例如，鸡蛋和豆腐含有','。例如，雞蛋和豆腐含有'],['，水果和蔬菜含有多种','，水果和蔬菜含有多種'],['。所以，小林购物时喜欢选择多种不同的食品。','。所以，小林購物時喜歡選擇多種不同的食品。']],answers:[['饮食','飲食'],['营养','營養'],['蛋白质','蛋白質'],['维生素','維生素']],extra:[['体温','體溫'],['建议','建議']]},
+{title:['听医生的建议','聽醫生的建議'],parts:[
+['昨天，小王觉得不舒服，开始','昨天，小王覺得不舒服，開始'],['，而且一直流鼻涕。他去看医生，护士先给他量','，而且一直流鼻涕。他去看醫生，護士先給他量'],['。他告诉医生，最近学习很忙，常常睡得很晚。医生给了他一些','。他告訴醫生，最近學習很忙，常常睡得很晚。醫生給了他一些'],['。几天以后，他觉得好多了。他决定以后多注意身体，不管多忙，都要保证有时间','。幾天以後，他覺得好多了。他決定以後多注意身體，不管多忙，都要保證有時間'],['。','。']],answers:[['咳嗽','咳嗽'],['体温','體溫'],['建议','建議'],['休息','休息']],extra:[['蛋白质','蛋白質'],['博物馆','博物館']]}
+];
+const $=id=>document.getElementById(id);const TOTAL=passages.length,TOTAL_BLANKS=passages.reduce((n,p)=>n+p.answers.length,0);let current=0,correct=0,checks=0,solved=[],values=[],startTime=0,elapsed=0,interval=null,active=false,passed=false,order=[],composing=new Set(),completed=new Set();
+const lang=()=> $('script').value==='t'?1:0;
+function renderOverview(){const l=lang();$('passageList').replaceChildren();passages.forEach((p,i)=>{const li=document.createElement('li');const badge=document.createElement('span');badge.className='index';badge.textContent=i+1;const title=document.createElement('span');title.textContent=p.title[l];li.append(badge,title);$('passageList').append(li)})}
+function renderProgress(){const l=lang();$('count').textContent=correct+' / '+TOTAL_BLANKS;$('bar').style.width=correct/TOTAL_BLANKS*100+'%';$('progress').setAttribute('aria-valuemax',TOTAL_BLANKS);$('progress').setAttribute('aria-valuenow',correct);$('completedLabel').textContent=completed.size+' of '+TOTAL+' passages complete';$('steps').replaceChildren();passages.forEach((p,i)=>{const step=document.createElement('span');step.className='step'+(completed.has(i)?' complete':i===current?' current':'');const number=document.createElement('strong');number.textContent=(completed.has(i)?'✓ ':'')+(i+1);const title=document.createElement('span');title.textContent=p.title[l];step.append(number,title);$('steps').append(step)})}
+
+function fmt(ms){const t=Math.floor(ms/100);return String(Math.floor(t/600)).padStart(2,'0')+':'+String(Math.floor(t/10)%60).padStart(2,'0')+'.'+(t%10)}
+function tick(){if(active){elapsed=performance.now()-startTime;$('timer').textContent=fmt(elapsed)}}
+function shuffle(a){for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]]}return a}
+function setup(){composing.clear();solved=[false,false,false,false];values=['','','',''];passed=false;order=shuffle([0,1,2,3,4,5]);$('feedback').textContent='';$('feedback').className='feedback';render()}
+function render(){
+const p=passages[current],l=lang();
+$('heading').textContent=p.title[l];$('page').textContent=(current+1)+' / '+TOTAL;$('topic').textContent='Reading '+(current+1)+' of '+TOTAL;
+renderProgress();
+$('bank').replaceChildren();const all=p.answers.concat(p.extra);order.forEach(i=>{const span=document.createElement('span');span.className='word';span.textContent=all[i][l];$('bank').append(span)});
+$('text').replaceChildren();
+p.parts.forEach((part,i)=>{$('text').append(document.createTextNode(part[l]));if(i<4){const wrap=document.createElement('span');wrap.className='blank';const n=document.createElement('span');n.className='n';n.textContent=(current*4+i+1)+'.';wrap.append(n);const field=document.createElement('input');field.id='blank'+i;field.type='text';field.lang=l?'zh-Hant':'zh-Hans';field.autocomplete='off';field.autocapitalize='off';field.spellcheck=false;field.setAttribute('aria-label','Blank '+(current*4+i+1));field.value=values[i];field.readOnly=solved[i];if(solved[i])field.dataset.state='ok';field.addEventListener('input',()=>{values[i]=field.value;delete field.dataset.state;field.removeAttribute('aria-invalid')});field.addEventListener('compositionstart',()=>composing.add(field.id));field.addEventListener('compositionend',()=>{composing.delete(field.id);values[i]=field.value});field.addEventListener('keydown',e=>{if(e.key==='Enter'){if(e.isComposing||e.keyCode===229||composing.has(field.id))return;e.preventDefault();check()}});wrap.append(field);$('text').append(wrap)}});
+$('check').disabled=passed;
+}
+function clean(s){return s.normalize('NFKC').replace(/[\s\u200B-\u200D\u2060\uFEFF\uFE00-\uFE0F]/gu,'').trim()}
+function check(e){
+ if(e)e.preventDefault();
+ if(!active||passed)return;
+ if(composing.size){$('feedback').textContent='Finish selecting your Chinese characters, then click Check answers again.';return}
+ checks++;
+ const p=passages[current],wrong=[];
+ for(let i=0;i<4;i++){
+  if(solved[i])continue;
+  const f=$('blank'+i);values[i]=f.value;
+  if(p.answers[i].map(clean).includes(clean(f.value))){
+   solved[i]=true;correct++;f.readOnly=true;f.dataset.state='ok';f.removeAttribute('aria-invalid');
+  }else{f.dataset.state='bad';f.setAttribute('aria-invalid','true');wrong.push(i)}
+ }
+ renderProgress();
+ if(wrong.length===0){
+  passed=true;$('check').disabled=true;completed.add(current);renderProgress();
+  if(completed.size===TOTAL && correct===TOTAL_BLANKS){finish();return}
+  const next=passages.findIndex((_,i)=>!completed.has(i));
+  if(next<0){$('feedback').textContent='Please restart the race. The answer count is incomplete.';return}
+  const finished=current+1;current=next;setup();
+  $('notice').hidden=false;$('notice').textContent='✓ Passage '+finished+' complete! All four answers correct.';
+  $('blank0').focus();
+ }else{
+  $('notice').hidden=true;$('feedback').className='feedback error';
+  $('feedback').textContent='✓ '+(4-wrong.length)+'/4 correct. Try blank'+(wrong.length===1?' ':'s ')+wrong.map(i=>current*4+i+1).join(', ')+'.';
+  $('blank'+wrong[0]).focus();
+ }
+}
+function start(){clearInterval(interval);current=0;correct=0;checks=0;completed.clear();elapsed=0;active=true;$('notice').hidden=true;startTime=performance.now();$('intro').hidden=true;$('result').hidden=true;$('game').hidden=false;setup();tick();interval=setInterval(tick,100);$('blank0').focus()}
+function finish(){if(completed.size!==TOTAL||correct!==TOTAL_BLANKS)return;tick();active=false;clearInterval(interval);$('game').hidden=true;$('result').hidden=false;$('finalTime').textContent=fmt(elapsed);$('attempts').textContent=checks;$('finalCorrect').textContent=correct+' / '+TOTAL_BLANKS;$('finalPassages').textContent='✓ '+completed.size+' of '+TOTAL+' passages completed';$('player').textContent=$('name').value.trim();$('again').focus()}
+function reset(confirmFirst){if(confirmFirst&&active&&!confirm('Restart the race? Your current progress and time will be lost.'))return;active=false;clearInterval(interval);$('game').hidden=true;$('result').hidden=true;$('intro').hidden=false;$('start').focus()}
+$('start').onclick=start;$('check').onclick=()=>check();$('form').addEventListener('submit',e=>{e.preventDefault();check()});$('restart').onclick=()=>reset(true);$('again').onclick=()=>reset(false);$('script').onchange=()=>{renderOverview();if(active){composing.clear();render()}};renderOverview();
+</script></body></html>
